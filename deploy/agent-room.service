@@ -1,0 +1,24 @@
+[Unit]
+Description=Agent Room single-owner workspace
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+WorkingDirectory=/opt/agent-room
+EnvironmentFile=/etc/agent-room.env
+ExecStart=/usr/bin/node /opt/agent-room/server.mjs
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=20
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+UMask=0077
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

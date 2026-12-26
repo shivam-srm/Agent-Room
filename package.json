@@ -1,0 +1,11 @@
+{
+  "name": "agent-room",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "python3 qa/test_agent_room.py"
+  }
+}
