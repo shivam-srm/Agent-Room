@@ -1,0 +1,397 @@
+{
+  "started": "2026-12-26T15:20:44.366183+00:00",
+  "finished": "2026-12-26T15:22:01.599893+00:00",
+  "node": "v24.22.3",
+  "chromium": "156.0.8078.79",
+  "sha256": {
+    "app.js": "e6c30aa307ca4db1fb27710af344f601959917c0dcb0cdb2a27aef1a3e6658cf",
+    "providers.mjs": "0e408f567a58eb193b6972ef3ee0d229c7c0b19ab003317abe1536fe425e72fa",
+    "index.html": "ee7bdb4d194abcfef29d2766cb3d2614097752d5b4f400cc7d8a6934b7785464",
+    "actions.js": "d1a36e33f270594bc1136a06ee9f7d67494cbad4356ae9c49eb8ba8348e86a82",
+    "actions.mjs": "da714fbef6ed4c0a9e6c2878e8a24490c6db71e361f78727b0afa8362af1569e",
+    "server.mjs": "73173ecd0bb8a33e1d7a9095c657c4dcc8a9a53ac6685c489df6eca84d8eccef",
+    "routes.js": "21d0f30224a3edf6ae05721c270b023709cdebaf9f5e07970be7320df4380e95",
+    "style.css": "52fbbe6a41037b75e82e38f043555c70b45749d00405a1e30a4855c0c75587fe"
+  },
+  "cases": [
+    {
+      "group": "HTTP & providers",
+      "title": "Text adapter / openrouter",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.03
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Text adapter / openai",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.009
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Text adapter / anthropic",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.004
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Text adapter / groq",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.013
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Text adapter / gemini",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.019
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Text adapter / deepseek",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.012
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Text adapter / xai",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.003
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Text adapter / perplexity",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.003
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Missing API key",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.003
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Unsupported provider",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.006
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Empty conversation",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.002
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Invalid provider credential",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.004
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Provider rate limit",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.006
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Empty provider reply",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.003
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "JSON null input is a client error",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.003
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Malformed JSON",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.006
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Oversized chat request",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.005
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Audio upload requires multipart",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.004
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Video prompt length limit",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.003
+    },
+    {
+      "group": "HTTP & providers",
+      "title": "Email requires explicit confirmation",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.002
+    },
+    {
+      "group": "Preview",
+      "title": "Running preview serves checkout / app.js",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.031
+    },
+    {
+      "group": "Preview",
+      "title": "Running preview serves checkout / actions.js",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.01
+    },
+    {
+      "group": "Preview",
+      "title": "Running preview serves checkout / routes.js",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.003
+    },
+    {
+      "group": "Preview",
+      "title": "Running preview serves checkout / style.css",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.002
+    },
+    {
+      "group": "Preview",
+      "title": "Running preview serves checkout / index.html",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.002
+    },
+    {
+      "group": "Production",
+      "title": "Startup fails closed without owner credentials",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.268
+    },
+    {
+      "group": "Production",
+      "title": "Health endpoint reports ready",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.01
+    },
+    {
+      "group": "Production",
+      "title": "Unauthenticated hub requires login",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.007
+    },
+    {
+      "group": "Production",
+      "title": "Unauthenticated API requires login",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.002
+    },
+    {
+      "group": "Production",
+      "title": "Owner can load protected UI with browser policies",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.007
+    },
+    {
+      "group": "Production",
+      "title": "Mismatched browser origin is rejected",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.002
+    },
+    {
+      "group": "Production",
+      "title": "JSON routes enforce content type",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.007
+    },
+    {
+      "group": "Production",
+      "title": "Authorized same-origin task crosses provider boundary",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.014
+    },
+    {
+      "group": "Production",
+      "title": "Per-process request budget returns HTTP 429",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.325
+    },
+    {
+      "group": "Production",
+      "title": "SIGTERM closes idle server successfully",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 0.0
+    },
+    {
+      "group": "Browser",
+      "title": "Model search and external account link",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 2.1
+    },
+    {
+      "group": "Browser",
+      "title": "Missing credentials preserve unsubmitted task",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 1.16
+    },
+    {
+      "group": "Browser",
+      "title": "Route preferences persist and secrets clear on reload",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 2.68
+    },
+    {
+      "group": "Browser",
+      "title": "Chat switches model and keeps four messages after reload",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 2.732
+    },
+    {
+      "group": "Browser",
+      "title": "Separate builder/reviewer keys, revision, approval, download and reload",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 3.861
+    },
+    {
+      "group": "Browser",
+      "title": "Second rejection stops without applying files",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 2.888
+    },
+    {
+      "group": "Browser",
+      "title": "Malformed model response marks run failed",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 2.92
+    },
+    {
+      "group": "Browser",
+      "title": "Cancel in-flight run",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 4.561
+    },
+    {
+      "group": "Browser",
+      "title": "Discard proposal leaves project empty",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 3.997
+    },
+    {
+      "group": "Browser",
+      "title": "Deep research attributes sources",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 3.794
+    },
+    {
+      "group": "Browser",
+      "title": "Transcription upload and persistence / openai",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 4.315
+    },
+    {
+      "group": "Browser",
+      "title": "Transcription upload and persistence / groq",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 4.146
+    },
+    {
+      "group": "Browser",
+      "title": "Video polls to success with media link",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 9.565
+    },
+    {
+      "group": "Browser",
+      "title": "Video polls to failure",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 10.369
+    },
+    {
+      "group": "Browser",
+      "title": "Application attachment, decline, confirm once and persist receipt",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 4.714
+    },
+    {
+      "group": "Browser",
+      "title": "Mobile hub and room fit a 390px viewport",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 2.694
+    },
+    {
+      "group": "Browser",
+      "title": "R\u00e9sum\u00e9 with spaces in filename can be attached",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 2.487
+    },
+    {
+      "group": "Browser",
+      "title": "Informational video question avoids paid render route",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 1.986
+    },
+    {
+      "group": "Browser",
+      "title": "New rooms in two tabs survive reload",
+      "status": "PASS",
+      "detail": null,
+      "seconds": 2.435
+    }
+  ],
+  "tested_application_commit": "eca7688620bc8d7365029c9833670903f105ad75"
+}
