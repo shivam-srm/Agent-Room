@@ -103,7 +103,22 @@ function settings(capability=null){
  $('#key').closest('details').open=!group;
  $('#key').value=key;$('#muse').value=models[4][5];$('#custom').value=models[6][5];$('dialog').showModal()}
 document.querySelectorAll('.settings').forEach(b=>b.onclick=settings);
-$('dialog').onclose=()=>{if($('dialog').returnValue==='save'){commitConnections();toolKeys.runway=$('#runwayKey').value.trim();toolKeys.resend=$('#resendKey').value.trim();key=$('#key').value.trim();models[4][5]=localStorage.muse=$('#muse').value.trim();models[6][5]=localStorage.custom=$('#custom').value.trim()}$('dialog').returnValue='';$('#routeFields').replaceChildren();$('#key').value='';$('#runwayKey').value='';$('#resendKey').value='';updateRouting();if(current)openRoom(current)};
+$('dialog form').addEventListener('submit', event => {
+ if (event.submitter?.value !== 'save') return;
+ commitConnections();
+ toolKeys.runway = $('#runwayKey').value.trim();
+ toolKeys.resend = $('#resendKey').value.trim();
+ key = $('#key').value.trim();
+ models[4][5] = localStorage.muse = $('#muse').value.trim();
+ models[6][5] = localStorage.custom = $('#custom').value.trim();
+});
+$('dialog').onclose = () => {
+ $('dialog').returnValue = '';
+ $('#routeFields').replaceChildren();
+ for (const field of ['#key','#runwayKey','#resendKey']) $(field).value = '';
+ updateRouting();
+ if (current) openRoom(current);
+};
 $('#picker').append(...models.map(([name],i)=>{const o=el('option',name);o.value=i;return o}));$('#picker').onchange=e=>{current.model=Number(e.target.value);save();openRoom(current)};
 $('#search').oninput=catalog;$('#home').onclick=home;$('.new').onclick=()=>{home();$('#search').value='';catalog();$('#search').focus()};
 $('#prompt').oninput=e=>{current.draft=e.target.value;save()};
